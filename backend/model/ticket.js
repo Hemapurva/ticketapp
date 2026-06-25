@@ -1,0 +1,22 @@
+const mongoose = require("mongoose");
+
+const ticketSchema = new mongoose.Schema({
+    title: {
+        type: String,
+        required: true
+    },
+    description: {
+        type: String,
+        required: true
+    },
+    priority: {
+        type: String,
+        required: true
+    },
+    createdby: {
+        type: String,
+        required: true
+    }
+});
+
+module.exports = mongoose.model("Ticket", ticketSchema);
